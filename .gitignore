@@ -1,0 +1,11 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+
+# Local-only study guide (do not upload)
+ManuscriptX_Viva_Study_Guide.pdf
